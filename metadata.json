@@ -1,0 +1,5 @@
+{
+  "name": "ATS CV & Cover Letter Generator",
+  "description": "Generate a customized, ATS-friendly CV and cover letter tailored for the UK Fintech job market using your existing resume and a job description.",
+  "requestFramePermissions": []
+}
